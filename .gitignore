@@ -1,0 +1,39 @@
+# Unity-generated folders
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+
+# User-specific settings
+UserSettings/
+
+# Cache and package artifacts
+MemoryCaptures/
+App_Data/
+
+# OS/editor clutter
+.DS_Store
+Thumbs.db
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.suo
+*.tmp
+*.tmp_proj
+*.csproj.user
+*.unityproj
+*.sln.iml
+
+# JetBrains Rider / VS Code cache
+.idea/
+.vscode/
